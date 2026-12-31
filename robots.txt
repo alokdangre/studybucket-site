@@ -1,3 +1,0 @@
-# Everybody may read this site, search engines and AI assistants too.
-User-agent: *
-Allow: /
